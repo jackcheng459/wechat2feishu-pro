@@ -1,7 +1,7 @@
 # 🛰️ wechat2feishu-pro
 ### 微信文章 → 飞书文档：高保真、全自动、智能剪藏工作站
 
-![Version](https://img.shields.io/badge/Version-v1.1.0--alpha-blue.svg?style=for-the-badge) ![Platform](https://img.shields.io/badge/Platform-Feishu%20|%20OpenClaw-green.svg?style=for-the-badge) ![License](https://img.shields.io/badge/License-MIT-orange.svg?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-v1.1.0--alpha-blue.svg?style=for-the-badge) ![Platform](https://img.shields.io/badge/Platform-Feishu%20|%20OpenClaw-green.svg?style=for-the-badge) [![License](https://img.shields.io/badge/License-MITNC--1.0-orange.svg?style=for-the-badge)](LICENSE)
 
 **wechat2feishu-pro** 是一款专为深度阅读者和知识管理者打造的自动化剪藏工具。它解决了微信图片防盗链、排版拉伸、代码块截断以及 Wiki 权限等核心痛点，并引入了“情报哨兵”系统实现 24/7 全自动订阅转存。
 
@@ -116,7 +116,7 @@ git pull origin main
 
 ## 🤝 鸣谢与申明
 *   灵感源自 `wechat2feishu`，由本人进行 Pro 级深度重构与功能扩展。
-*   本项目仅供个人学习与知识沉淀使用，请遵守相关法律法规。
+*   本仓库中程建都有权许可的原创部分自本次许可变更起采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方材料保留原有许可和署名，已授出的旧版许可不受影响。 `wechat2feishu` 等上游材料、第三方文章、用户数据、运行记录、凭据及备份文件不在本次授权范围内。
 
 ---
 *wechat2feishu-pro v1.1.0-alpha | 2026-03-11*
